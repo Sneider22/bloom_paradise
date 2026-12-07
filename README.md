@@ -1,6 +1,18 @@
-# Bloom Paradise 
+<div align="center">
 
-Sitio web de presentación y ventas para **Bloon Paradise**, una tienda de arreglos florales y regalos artesanales ubicada en Madeira, Portugal. La página actúa como catálogo visual interactivo y canal directo de contacto con clientes a través de WhatsApp.
+# Bloom Paradise
+
+Sitio web de presentación y ventas para **Bloom Paradise**, una tienda de arreglos florales y regalos artesanales ubicada en Madeira, Portugal. La página actúa como catálogo visual interactivo y canal directo de contacto con clientes a través de WhatsApp.
+
+[![Ver sitio](https://img.shields.io/badge/Ver_sitio-bloom--paradise-C2577A?style=for-the-badge&logo=vercel&logoColor=white)](https://bloom-paradise.vercel.app)
+[![Instagram](https://img.shields.io/badge/Instagram-@bloom__paradise27-C2577A?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/bloom_paradise27/)
+
+![React](https://img.shields.io/badge/React_19-0D233A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite_8-0D233A?style=for-the-badge&logo=vite&logoColor=A78BFA)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-0D233A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0D233A?style=for-the-badge&logo=framer&logoColor=white)
+
+</div>
 
 ---
 
@@ -48,3 +60,10 @@ src/
 | Framer Motion | Animaciones e interacciones |
 
 ---
+
+## Autores
+
+Desarrollado por **Sneider Araque** y **Freddy Alemán**.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Sneider22-0D233A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sneider22)
+[![GitHub](https://img.shields.io/badge/GitHub-FreddyAlemaan-0D233A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FreddyAlemaan)
