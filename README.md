@@ -4,13 +4,13 @@
 
 Sitio web de presentación y ventas para **Bloom Paradise**, una tienda de arreglos florales y regalos artesanales ubicada en Madeira, Portugal. La página actúa como catálogo visual interactivo y canal directo de contacto con clientes a través de WhatsApp.
 
-[![Ver sitio](https://img.shields.io/badge/Ver_sitio-bloom--paradise-C2577A?style=for-the-badge&logo=vercel&logoColor=white)](https://bloom-paradise.vercel.app)
-[![Instagram](https://img.shields.io/badge/Instagram-@bloom__paradise27-C2577A?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/bloom_paradise27/)
+[![Ver sitio](docs/badges/ver-sitio-bloom-paradise.svg)](https://bloom-paradise.vercel.app)
+[![Instagram](docs/badges/instagram-bloom-paradise27.svg)](https://www.instagram.com/bloom_paradise27/)
 
-![React](https://img.shields.io/badge/React_19-0D233A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite_8-0D233A?style=for-the-badge&logo=vite&logoColor=A78BFA)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-0D233A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0D233A?style=for-the-badge&logo=framer&logoColor=white)
+![React](docs/badges/react-19.svg)
+![Vite](docs/badges/vite-8.svg)
+![Tailwind CSS](docs/badges/tailwind-css-4.svg)
+![Framer Motion](docs/badges/framer-motion.svg)
 
 </div>
 
@@ -65,5 +65,5 @@ src/
 
 Desarrollado por **Sneider Araque** y **Freddy Alemán**.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Sneider22-0D233A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sneider22)
-[![GitHub](https://img.shields.io/badge/GitHub-FreddyAlemaan-0D233A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FreddyAlemaan)
+[![GitHub](docs/badges/github-sneider22.svg)](https://github.com/Sneider22)
+[![GitHub](docs/badges/github-freddyalemaan.svg)](https://github.com/FreddyAlemaan)
